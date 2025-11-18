@@ -1,0 +1,15 @@
+[
+  { "native": "नमस्ते।", "translation": "Hello." },
+  { "native": "आप कैसे हैं?", "translation": "How are you?" },
+  { "native": "मैं ठीक हूँ।", "translation": "I am fine." },
+  { "native": "धन्यवाद।", "translation": "Thank you." },
+  { "native": "कृपया।", "translation": "Please." },
+  { "native": "माफ कीजिए।", "translation": "Excuse me." },
+  { "native": "आपका नाम क्या है?", "translation": "What is your name?" },
+  { "native": "मेरा नाम ... है।", "translation": "My name is ..." },
+  { "native": "यह कितने का है?", "translation": "How much is this?" },
+  { "native": "मुझे यह चाहिए।", "translation": "I want this." }
+]
+
+
+
